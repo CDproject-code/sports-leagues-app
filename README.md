@@ -40,7 +40,9 @@ npm install
 npm run dev
 
 Open http://localhost:5173 in your browser.
+```
 
+---
 
 ## How AI Assisted in This Project
 
@@ -53,6 +55,8 @@ During development, I used **ChatGPT (GPT-5-mini)** to:
 Other tools used:
 
 - **GitHub Copilot**: Assisted with small code snippets and boilerplate.
+
+
 
 
 
